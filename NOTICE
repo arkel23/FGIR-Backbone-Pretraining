@@ -1,0 +1,15 @@
+FGIR-Backbone-Pretraining
+Copyright 2026 The FGIR-Backbone-Pretraining authors
+
+This product includes software derived from PyTorch Image Models (timm),
+https://github.com/huggingface/pytorch-image-models, Copyright 2019 Ross Wightman,
+licensed under the Apache License, Version 2.0:
+
+- backbone_pretraining/model_utils/resnet.py (timm v0.9.12 timm/models/resnet.py)
+- backbone_pretraining/model_utils/vit.py (timm v0.9.12 timm/models/vision_transformer.py)
+- backbone_pretraining/model_utils/model_utils.py (timm v0.9.12 timm/models/_builder.py)
+- backbone_pretraining/train_utils/scaler.py (timm timm/utils/cuda.py)
+
+The changes replace each classifier with a pre-classifier (Linear, BatchNorm1d, ELU)
+and a linear head, add checkpoint filters for the self-supervised weights listed in
+README.md, and rename the registered models with an hi prefix.

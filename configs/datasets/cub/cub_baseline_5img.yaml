@@ -1,0 +1,11 @@
+dataset_name: 'cub_baseline'
+dataset_root_path: '../../data/cub/CUB_200_2011'
+df_train: 'train_5img.csv'
+df_trainval: train_val_5img.csv
+df_val: 'val.csv'
+df_test: 'test.csv'
+folder_train: 'images'
+folder_val: 'images'
+folder_test: 'images'
+df_classid_classname: 'classid_classname.csv'
+img_per_class: 5

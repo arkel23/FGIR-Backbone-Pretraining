@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# run outputs and weights
+results_train/
+wandb/
+*.pth
+*.pt
+*.log

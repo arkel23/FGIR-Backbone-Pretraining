@@ -1,0 +1,11 @@
+dataset_name: 'cars_baseline'
+dataset_root_path: '../../data/cars'
+df_train: 'train_5img.csv'
+df_trainval: train_val_5img.csv
+df_val: 'val.csv'
+df_test: 'test.csv'
+folder_train: 'car_ims'
+folder_val: 'car_ims'
+folder_test: 'car_ims'
+df_classid_classname: 'classid_classname.csv'
+img_per_class: 5
